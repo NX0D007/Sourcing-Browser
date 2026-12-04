@@ -1,67 +1,77 @@
-# 🔍 SIRET/SIREN Sourcing Launcher – Chrome Extension
+<div align="center">
 
-A lightweight Chrome extension that helps sourcing specialists automate lookups of French suppliers using SIRET or SIREN numbers.
+<img src="icon128.png" width="88" alt="Sourcing Browser logo">
 
----
+# Sourcing Browser
 
-## ✨ Features
+### One input. Every lookup tab opened for you.
 
-- 🎯 Launches multiple sourcing websites (Corporama, Infonet, Selligent, etc.) instantly using a single SIRET or SIREN input.
-- 🧩 Minimal UI: overlays a clean input bar directly on any webpage.
-- 🇫🇷 Designed for French suppliers only (mainland – excludes DOM-TOM).
-- 🔐 Fully local – no data is stored or sent anywhere.
-- ⚡ Speeds up verification of wholesalers, retailers, and manufacturers.
+A small Chrome extension that checks a French company on several sourcing sites at once,<br>
+from a **SIREN / SIRET number** or a **company name**.
 
----
+![Chrome](https://img.shields.io/badge/Chrome-Extension-4285F4?style=for-the-badge&logo=googlechrome&logoColor=white)
+![Manifest V3](https://img.shields.io/badge/Manifest-V3-1877F2?style=for-the-badge)
+![JavaScript](https://img.shields.io/badge/Vanilla-JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 
-## 🎯 Who is this for?
-
-- Sourcing specialists (sourceurs)
-- Purchasing agents (acheteurs)
-- Business developers working with French markets
-- Teams using tools like Corporama + Selligent CRM
+</div>
 
 ---
 
-## 🚫 What it's **not** for
+## 💡 Why
 
-- Service providers  
-- Central purchasing organizations  
-- Non-French or DOM-TOM based companies
-
----
-
-## 📸 Preview
-
-> _Coming soon: GIF showing real-time supplier lookup across tabs_
+When you check a supplier, you usually open the same sites one by one and paste the same number or name each time.
+Sourcing Browser does it in one click: type once, press **Enter**, and the tabs open in the background.
 
 ---
 
-## 🛠 How to Use
+## ✨ What it opens
 
-1. Clone or download the repo.
-2. Go to `chrome://extensions` and enable **Developer Mode**.
-3. Click **Load unpacked** and select the extension folder.
-4. Click the extension icon (🔍) and enter a **SIRET or SIREN**.
-5. Watch it open all lookup tabs automatically.
+| You type | Tabs opened |
+|---|---|
+| **A SIREN or SIRET** (9 to 14 digits) | Societe.com · Google search on Infonet.fr |
+| **A company name** | Societe.com · PagesJaunes · LinkedIn company search · Google search on Infonet.fr |
+
+Other details:
+- Tabs open **in the background**, so you stay on your current page.
+- A **3-second lock** stops double clicks from opening everything twice.
+- **Dark / light mode** follows your system theme.
+- **Fully local:** nothing is stored or sent anywhere except the sites it opens.
 
 ---
 
-## 🧪 Built With
+## 🚀 Installation
 
-- JavaScript / Manifest v3
-- Simple popup HTML interface
-- Zero dependencies
+1. **Download** this repo (`Code` → `Download ZIP`) and unzip it
+2. Go to `chrome://extensions` and turn on **Developer mode**
+3. Click **Load unpacked** and select the folder
+4. Click the 🔍 icon, type a SIREN, SIRET or company name, and press **Enter**
+
+---
+
+## 🧱 Project structure
+
+```
+Sourcing-Browser/
+├── manifest.json   # Chrome extension config (Manifest V3)
+├── popup.html      # The small input window (+ styles)
+├── popup.js        # Detects number vs name, opens the tabs
+└── icon128.png     # Extension icon
+```
+
+---
+
+## 🔗 Related project
+
+For building targeted supplier searches by product, supplier type and location, see **[SupplyHunter](https://github.com/NX0D007/Supply-Hunter)**.
 
 ---
 
 ## 🤝 Credits
 
-Developed by [@nX0D007 (N. Lakhnech)](https://www.linkedin.com/in/n-lakhnech)
+<div align="center">
 
----
+Designed & developed by **[N. Lakhnech](https://www.linkedin.com/in/n-lakhnech)**
 
-## 📬 Want to contribute?
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-N.%20Lakhnech-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/n-lakhnech)
 
-Open to suggestions or feature requests — feel free to fork or contact me on LinkedIn.
-
+</div>
